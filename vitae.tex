@@ -18,7 +18,7 @@
 \newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
 
 \name{Nicholas W. Breitling}
-\address{744 Applewood Cir., Victoria, MN 55386}
+\address{2233 Tech Drive, Room 3303, Evanston, IL 60208}
 \address{(+1) 952-905-4220 \\ breitnw@u.northwestern.edu}
 
 \begin{document}
@@ -28,14 +28,20 @@
 % +-------------------+
 
 \begin{rSection}{Education}
-  \begin{rItem}{Northwestern University}{\textit{Evanston, IL} $\cdot$ 4.0 GPA}{Sep. 2024}{Present}
-    \item Pursuing Bachelor of Science in Computer Science
-    \item Coursework: Programming Languages, Dynamics of Programming Languages, Proving Properties of Programs with Mechanized Logic, Intro to Type Systems, DSA, Computer Systems, Operating Systems
-    \item Awards and Honors: Tau Beta Pi Inductee, Summer Undergraduate Research Grant, High Honors Dean's List
+  \begin{rItem}{Northwestern University}{\textit{Evanston, IL}}{Sep. 2026}{Present}
+    \item PhD student studying programming languages, advised by Christos Dimoulas
+  \end{rItem}
+
+  \begin{rItem}{Northwestern University}{\textit{Evanston, IL} $\cdot$ 4.0
+      GPA}{Sep. 2024}{Jun. 2026}
+    \item Bachelor of Science in Computer Science
+    \item Relevant coursework: Programming Languages, Dynamics of Programming Languages,
+    Programming Language Pragmatics, Proving Properties of Programs with Mechanized Logic, Intro to Type Systems
+    \item Awards and Honors: Outstanding CS Senior, Tau Beta Pi Inductee, Summer Undergraduate Research Grant, High Honors Dean's List
   \end{rItem}
 
   \begin{rItem}{Northeastern University}{\textit{Boston, MA} $\cdot$ 4.0 GPA}{Sep. 2023}{Apr. 2024}
-    \item Coursework: Accel.\ Fundamentals of Computer Science 1 and 2, Accel.\ Discrete Structures, Intensive Math Reasoning, Logic \& Computation
+    \item Relevant coursework: Accel.\ Fundamentals of Computer Science 1 and 2, Accel.\ Discrete Structures, Intensive Math Reasoning, Logic \& Computation
   \end{rItem}
 
   % \begin{rItem}{Minnetonka High School}{Minnetonka, MN}{Sep. 2019}{Jun. 2024}
@@ -52,16 +58,26 @@
 \begin{rSection}{Research and projects}
 
   % Northwestern trace-contracts research
-  \begin{rItem}{Programming Languages Research Intern}{Northwestern Univ., \it Evanston, IL}{Jan. 2025}{Present}
-    \item Awarded Summer Undergraduate Research Grant to design and conduct a Rational Programmer (RP) experiment investigating the pragmatics of software contracts in the context of testing
-    \item Investigate the space of strategies for replacing a tests with contracts while maintaining test suite effectiveness
-    \item Encode replacement strategies using rational programmers, autonomous agents that use input from language features (mutation score, code coverage, etc) to transform programs in a large program corpus. Implement RPs based on test suite reduction literature, in addition to dependency-based and random strategies
-    \item Design and implement infrastructure for large-scale experimentation, including efficient mutation score collection in an exponential configuration space
-    \item Evaluate RPs by performing mutation analysis on their resulting testing suites, providing actionable feedback on the programming strategies they embody
+  \begin{rItem}{Undergraduate Researcher}{Northwestern Univ., \it Evanston,
+      IL}{Jan. 2025}{Jun. 2026}
+    \item Awarded Summer Undergraduate Research Grant to study whether and how
+    software contracts can help developers test code more effectively
+    \item Developed operation-semantics models of higher-order behavioral
+    contracts and trace contracts in PLT Redex to understand their formal
+    underpinnings
+    \item Designed a Rational Programmer experiment to investigate the space of
+    strategies for replacing tests with contracts by encoding these strategies
+    algorithmically and measuring their effectiveness with mutation analysis
+    \item Implemented infrastructure for large-scale experimentation on
+    Condor infrastructure, including efficient mutation score collection in an exponential
+    configuration space
+    \item A publication is currently in progress to share the results, with
+    preliminary experiments supporting contracts' potential for improving
+    test-suite effectiveness
   \end{rItem}
 
   % PRL-PRG research
-  \begin{rItem}{Compilers Research Intern}{Czech Technical University, \it Prague, CZ}{Jan. 2024}{Sep. 2024}
+  \begin{rItem}{Undergraduate Research Assistant}{Czech Technical University, \it Prague, CZ}{Jan. 2024}{Sep. 2024}
     \item Collaborated on the development of a new infrastructure for just-in-time compilation of R language
     \item Aided in transition from C++ to Java compile server, focusing on RDS serializer implementation. Added full support for R s-expressions, including closures, promises, environments, vectors, lists, symbols, and builtins.
     \item Implemented bytecode serialization in the GNU R bytecode format, entailing a mapping from our bytecode to the GNU R standard and cycle-aware constant pool serialization
@@ -91,12 +107,14 @@
   % Other projects
   {\bf Other projects} {\em (full list at github.com/breitnw)}
   \begin{itemize}
-    \item \parbox{3cm}{\em mndco11age.xyz:} Portfolio website and webserver; developed with Rust and OpenSSL
+    \item \parbox{3cm}{\em CLoVer:} Application and DSL for creating music visualizations, currently being developed with Haskell
     \item \parbox{3cm}{\em rhyolite:} Vulkan-based mesh rendering engine, developed with Rust and GLSL
     \item \parbox{3cm}{\em micromusic:} Apple Music miniplayer and queue manager, developed with Rust, C, and SDL2
   \end{itemize}
 
 \end{rSection}
+
+\pagebreak
 
 % +------------------+
 % | OTHER EXPERIENCE |
@@ -104,10 +122,11 @@
 
 \begin{rSection}{Other experience}
   % Peer Mentoring
-  \begin{rItem}{Peer Mentor}{Northwestern University, \it Evanston, IL}{Sep. 2025}{Present}
-    \item Host office hours (5 hours/week), mentoring students in COMP{\_}SCI 321: Programming Languages
-    \item Guide students through problems in interpreter and compiler implementation, building their understanding of course concepts as well as essential design patterns such as pattern matching and recursion
-    \item Meet weekly with course leadership to discuss and address student needs
+  \begin{rItem}{Peer Mentor}{Northwestern University, \it Evanston, IL}{Sep.
+      2025}{Jun. 2026}
+    \item Hosted office hours (5 hours/week), mentoring students in COMP{\_}SCI 321: Programming Languages
+    \item Guided students through problems in interpreter and compiler implementation, building their understanding of course concepts as well as essential design patterns such as pattern matching and recursion
+    \item Met weekly with course leadership to discuss and address student needs
   \end{rItem}
 
   % CodeNinjas
@@ -121,7 +140,7 @@
     \item Developed full-stack administration dashboard, aiding in delivery of meals to food-insecure families
     \item Bridged meal request and route assignment APIs with an interactive map, greatly reducing manual entry time by automating route calculation and assignment
     \item Used Python and Redis for data processing, Flask for web service, and Jinja for templating
-    \item Collaborated regularly with organization leadership to address needs for administration, user permissions and security
+    \item Met regularly with organization leadership to address needs for administration, user permissions and security
   \end{rItem}
 \end{rSection}
 
@@ -136,9 +155,9 @@
   \end{rItem}
 
   \begin{rItem}{Embedded Software Developer}{Northwestern Baja SAE}{Oct. 2024}{Present}
-    \item Implement platform-agnostic, immediate-mode GUI library in C, enabling users to compose and customize layouts using binary trees and functional programming idioms
-    \item Use said library to develop customizable heads-up display, informing driver of engine, fuel, and other metrics
-    \item Develop ESP32 microcontroller software for eCVT (electronic continuously-variable transmission) in C++, configuring and tuning hall-sensor and linear encoder PID inputs to maintain optimal output RPM
+    \item Develop GUI library and customizable heads-up display for a racing vehicle, informing
+    driver of engine, fuel, GPS location, and other metrics
+    \item Contribute to ESP32 microcontroller software for eCVT (electronic continuously-variable transmission) in C++, configuring and tuning hall-sensor and linear encoder PID inputs to maintain optimal output RPM
   \end{rItem}
 
   \begin{rItem}{Curriculum Developer}{StemOUT}{Jan. 2024}{Apr. 2024}
